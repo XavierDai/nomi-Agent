@@ -1,0 +1,23 @@
+Nomi Agent
+Copyright 2026 Wentao Dai
+
+This notice applies only to the Nomi Agent files listed in NomiAgent_README.md.
+It does not cover other projects or archived files that happen to be stored
+in the same directory.
+
+Nomi Agent is provided under the Apache License, Version 2.0. See
+NomiAgent_LICENSE for the license text. The license does not grant permission
+to use the Nomi name or any other project branding as a product trademark.
+
+Third-party software
+--------------------
+
+Nomi Agent uses third-party Python packages at runtime, including FastAPI,
+Uvicorn, Pydantic, Requests, Trafilatura, Beautiful Soup, Ollama, Pillow, and
+optionally FastMCP and pypdf. These packages are not relicensed by this notice:
+each remains under its own license and copyright notices. Check the package
+metadata and upstream project before redistributing a bundled application.
+
+Nomi Agent does not include model weights, an Ollama installation, remote
+model services, MCP servers, or software integrations. Those are supplied and
+licensed separately by their respective providers.
